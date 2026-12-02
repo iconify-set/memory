@@ -1,0 +1,294 @@
+{
+    "categories": {
+        "Account / User": [
+            "account",
+            "account-box"
+        ],
+        "Alert / Error": [
+            "alert",
+            "alert-box",
+            "alert-box-fill",
+            "alert-circle",
+            "alert-circle-fill",
+            "alert-octagon",
+            "alert-rhombus",
+            "alert-rhombus-fill",
+            "tooltip-above-alert",
+            "tooltip-below-alert",
+            "tooltip-end-alert",
+            "tooltip-start-alert"
+        ],
+        "Alpha / Numeric": [
+            "alpha-a",
+            "alpha-a-fill",
+            "alpha-b",
+            "alpha-b-fill",
+            "alpha-c",
+            "alpha-c-fill",
+            "alpha-d",
+            "alpha-d-fill",
+            "alpha-e",
+            "alpha-e-fill",
+            "alpha-f",
+            "alpha-f-fill",
+            "alpha-g",
+            "alpha-g-fill",
+            "alpha-h",
+            "alpha-h-fill",
+            "alpha-i",
+            "alpha-i-fill",
+            "alpha-j",
+            "alpha-j-fill",
+            "alpha-k",
+            "alpha-k-fill",
+            "alpha-l",
+            "alpha-l-fill",
+            "alpha-m",
+            "alpha-m-fill",
+            "alpha-n",
+            "alpha-n-fill",
+            "alpha-o",
+            "alpha-o-fill",
+            "alpha-p",
+            "alpha-p-fill",
+            "alpha-q",
+            "alpha-q-fill",
+            "alpha-r",
+            "alpha-r-fill",
+            "alpha-s",
+            "alpha-s-fill",
+            "alpha-t",
+            "alpha-t-fill",
+            "alpha-u",
+            "alpha-u-fill",
+            "alpha-v",
+            "alpha-v-fill",
+            "alpha-w",
+            "alpha-w-fill",
+            "alpha-x",
+            "alpha-x-fill",
+            "alpha-y",
+            "alpha-y-fill",
+            "alpha-z",
+            "alpha-z-fill"
+        ],
+        "Animal": [
+            "bug",
+            "bug-fill"
+        ],
+        "Arrow": [
+            "arrow-bottom-left",
+            "arrow-bottom-left-circle",
+            "arrow-bottom-right",
+            "arrow-bottom-right-circle",
+            "arrow-down",
+            "arrow-down-bold",
+            "arrow-down-circle",
+            "arrow-down-left",
+            "arrow-down-right",
+            "arrow-left",
+            "arrow-left-bold",
+            "arrow-left-circle",
+            "arrow-left-down",
+            "arrow-left-right",
+            "arrow-left-up",
+            "arrow-right",
+            "arrow-right-bold",
+            "arrow-right-circle",
+            "arrow-right-down",
+            "arrow-right-up",
+            "arrow-top-left",
+            "arrow-top-left-circle",
+            "arrow-top-right",
+            "arrow-top-right-circle",
+            "arrow-up",
+            "arrow-up-bold",
+            "arrow-up-circle",
+            "arrow-up-down",
+            "arrow-up-left",
+            "arrow-up-right"
+        ],
+        "Audio": [
+            "microphone",
+            "music-note",
+            "pause",
+            "play",
+            "stop",
+            "volume-high",
+            "volume-low",
+            "volume-medium",
+            "volume-mute"
+        ],
+        "Battery": [
+            "battery-0",
+            "battery-100",
+            "battery-25",
+            "battery-50",
+            "battery-75"
+        ],
+        "Clothing": [
+            "necklace"
+        ],
+        "Currency": [
+            "credit-card"
+        ],
+        "Database": [
+            "database"
+        ],
+        "Date / Time": [
+            "calendar",
+            "calendar-month",
+            "clock"
+        ],
+        "Developer / Languages": [
+            "application",
+            "application-code",
+            "bug",
+            "bug-fill",
+            "script",
+            "terminal"
+        ],
+        "Device / Tech": [
+            "device",
+            "monitor",
+            "monitor-image"
+        ],
+        "Drawing / Art": [
+            "image",
+            "pencil"
+        ],
+        "Edit / Modify": [
+            "pencil"
+        ],
+        "Files / Folders": [
+            "file",
+            "folder",
+            "folder-open"
+        ],
+        "Food / Drink": [
+            "coffee"
+        ],
+        "Form": [
+            "check",
+            "checkbox-blank",
+            "checkbox-cross",
+            "checkbox-marked",
+            "radiobox",
+            "radiobox-marked"
+        ],
+        "Gaming / RPG": [
+            "arrow",
+            "axe",
+            "battle-axe",
+            "bow",
+            "bow-arrow",
+            "device",
+            "gamepad",
+            "gamepad-center-fill",
+            "gamepad-down-fill",
+            "gamepad-down-left-fill",
+            "gamepad-down-right-fill",
+            "gamepad-left-fill",
+            "gamepad-right-fill",
+            "gamepad-up-fill",
+            "gamepad-up-left-fill",
+            "gamepad-up-right-fill",
+            "pickaxe",
+            "shield",
+            "sword"
+        ],
+        "Hardware / Tools": [
+            "axe",
+            "pickaxe",
+            "toolbox"
+        ],
+        "Health / Beauty": [
+            "necklace"
+        ],
+        "Home Automation": [
+            "door",
+            "door-box",
+            "door-open",
+            "lightbulb"
+        ],
+        "Math": [
+            "calculator",
+            "chart-bar",
+            "division",
+            "minus",
+            "multiply",
+            "plus"
+        ],
+        "Music": [
+            "microphone",
+            "music-note",
+            "pause",
+            "play",
+            "speaker",
+            "stop"
+        ],
+        "Navigation": [
+            "compass",
+            "compass-east-arrow",
+            "compass-north-arrow",
+            "compass-north-east",
+            "compass-north-west",
+            "compass-south-arrow",
+            "compass-south-east",
+            "compass-south-west",
+            "compass-west-arrow",
+            "map"
+        ],
+        "Notification": [
+            "notification"
+        ],
+        "Science": [
+            "flask",
+            "flask-empty",
+            "flask-round-bottom",
+            "flask-round-bottom-empty"
+        ],
+        "Shape": [
+            "alert-octagon",
+            "circle",
+            "octagon"
+        ],
+        "Shopping": [
+            "cart",
+            "credit-card"
+        ],
+        "Text / Content / Format": [
+            "border-bottom",
+            "border-bottom-left",
+            "border-bottom-left-right",
+            "border-bottom-right",
+            "border-inside",
+            "border-left",
+            "border-left-right",
+            "border-none",
+            "border-outside",
+            "border-right",
+            "border-top",
+            "border-top-bottom",
+            "border-top-left",
+            "border-top-left-bottom",
+            "border-top-left-right",
+            "border-top-right",
+            "border-top-right-bottom"
+        ],
+        "Tooltip": [
+            "tooltip-above",
+            "tooltip-above-alert",
+            "tooltip-above-text",
+            "tooltip-below",
+            "tooltip-below-alert",
+            "tooltip-below-text",
+            "tooltip-end",
+            "tooltip-end-alert",
+            "tooltip-end-text",
+            "tooltip-start",
+            "tooltip-start-alert",
+            "tooltip-start-text"
+        ]
+    }
+}
